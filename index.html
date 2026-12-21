@@ -810,17 +810,17 @@
   </div>
 </section>
 
-<!-- 10 ─ Kiralama ve fiyat (yapışkan). Antrasit fiyat kartı: kira ekrana girerken sayarak 24.000 ₺'ye çıkar,
+<!-- 10 ─ Kiralama ve fiyat (yapışkan). Antrasit fiyat kartı: kira ekrana girerken sayarak 22.000 ₺'ye çıkar (fiyatlar 22.000 ₺'den başlıyor, kullanıcıdan 21.12.2026),
      kaydırdıkça kartın içinde aidat ve faturalar, altında kısa/uzun dönem gelir; kartın üzerinden ışık geçer.
      Kısa dönem en az 1 aydır; günlük kiralama yapılmaz. -->
 <section class="sahne" id="kiralama" data-adimlar="4">
   <div class="yapiskan tam">
     <div class="ic">
-      <div class="bas"><div class="ust-yazi">Kiralama</div><h2 class="baslik">Aylık, <em>sade fiyat.</em></h2></div>
+      <div class="bas"><div class="ust-yazi">Kiralama</div><h2 class="baslik">22.000 ₺'den <em>başlayan fiyatlar.</em></h2></div>
       <div class="fiyat-kart">
         <span class="fk-filigran" aria-hidden="true">₺</span>
-        <div class="fk-ust"><small>Aylık kira</small><span class="fk-etiket">Eşyalı 1+1</span></div>
-        <div class="tutar"><b id="kira-sayi">24.000</b><span>₺ / ay</span></div>
+        <div class="fk-ust"><small>Aylık kira · başlangıç</small><span class="fk-etiket">Eşyalı 1+1</span></div>
+        <div class="tutar"><b id="kira-sayi">22.000</b><span>₺ / ay</span></div>
         <div class="fk-giderler">
           <div class="fk-gider" data-adim="1"><span>Aidat</span><b>1.300 ₺ / ay</b></div>
           <div class="fk-gider" data-adim="2"><span>Faturalar<small>Elektrik, su, doğalgaz</small></span><b>Kullandığınız kadar</b></div>
@@ -1122,8 +1122,8 @@
       tekiniSec(ovguNoktalar, sira);
     }
 
-    // 10. Kiralama: bölüm ekrana girerken kira 0'dan 24.000 ₺'ye sayar (yüzer yüzer).
-    kiraSayi.textContent = (Math.round((24000 * yumusat(girisIlerleme(kiralama, 0.2))) / 100) * 100).toLocaleString('tr-TR');
+    // 10. Kiralama: bölüm ekrana girerken kira 0'dan 22.000 ₺'ye sayar (yüzer yüzer).
+    kiraSayi.textContent = (Math.round((22000 * yumusat(girisIlerleme(kiralama, 0.2))) / 100) * 100).toLocaleString('tr-TR');
 
     // 11. Süreç: kaydırdıkça çizgi dolar, numaralar yanar; sıradaki adım kart olarak öne çıkar.
     {
@@ -1151,7 +1151,7 @@
     $('#ilerleme').style.width = (scrollY / (document.documentElement.scrollHeight - H)) * 100 + '%';
   }
 
-  // Sayı sıfırdan hedefe 1,2 saniyede artar (24.000 gibi binlik ayraçla).
+  // Sayı sıfırdan hedefe 1,2 saniyede artar (22.000 gibi binlik ayraçla).
   function say(e) {
     const hedef = Number(e.dataset.say), bas = performance.now();
     (function ciz(an) {
